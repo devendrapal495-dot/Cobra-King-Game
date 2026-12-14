@@ -1,0 +1,8 @@
+{
+  "name": "Serpent",
+  "description": "A tactile, precision-crafted 2D Snake arcade game with responsive input buffering, dynamic speed scaling, and synthesized Web Audio feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
