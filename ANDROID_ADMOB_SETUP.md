@@ -13,9 +13,9 @@ This project is pre-wired with `@capacitor/core`, `@capacitor-community/admob`, 
 
 1. Install Capacitor CLI & Android platform:
    ```bash
-   npm install
-   npm install @capacitor/cli@^9.0.0 @capacitor/android@^9.0.0
-   npm run build
+   npm install --legacy-peer-deps
+   npm install --legacy-peer-deps @capacitor/cli@^9.0.0 @capacitor/android@^9.0.0
+   npm run build --legacy-peer-deps
    npx cap add android
    ```
 2. Add your AdMob **App ID** inside `android/app/src/main/AndroidManifest.xml` inside `<application>...</application>`:

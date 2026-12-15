@@ -10,6 +10,8 @@ on:
 jobs:
   build-apk:
     runs-on: ubuntu-latest
+    env:
+      npm_config_legacy_peer_deps: "true"
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -32,9 +34,9 @@ jobs:
 
       - name: Install dependencies and build web app
         run: |
-          npm install --no-audit --no-fund
-          npm install --no-audit --no-fund @capacitor/cli@^9.0.0 @capacitor/android@^9.0.0
-          npm run build
+          npm install --legacy-peer-deps --no-audit --no-fund
+          npm install --legacy-peer-deps --no-audit --no-fund @capacitor/cli@^9.0.0 @capacitor/android@^9.0.0
+          npm run build --legacy-peer-deps
 
       - name: Add Android platform and configure AdMob + Landscape
         run: |
