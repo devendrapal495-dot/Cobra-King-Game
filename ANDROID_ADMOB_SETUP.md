@@ -1,6 +1,6 @@
 # Android APK Export Setup (Phone + PC)
 
-This project is pre-wired with `@capacitor/core`, `@capacitor-community/admob`, `capacitor.config.ts`, and `.github/workflows/android-apk.yml` to show your bottom banner ad (`ca-app-pub-1133447970595283/7833765000`) on the Home screen.
+This project is pre-wired with `@capacitor/core`, `@capacitor-community/admob`, `capacitor.config.ts`, and `.github/workflows/build-apk.yml` to show your bottom banner ad (`ca-app-pub-1133447970595283/7833765000`) on the Home screen.
 
 ## Build APK Using Only a Phone (GitHub Actions — No PC Needed)
 
